@@ -41,7 +41,7 @@ If there are spaces in the process name you must put quotation marks around the 
 To use this application with Voice Attack choose Run an Application (in Other) when creating the sequence for your command. Browse to the location you extracted CLMControl.exe to and then fill in the process name and the list of commands you wish to perform.
 
 For example to issue the Play/Pause command to Spotify you would use something like:
-![](Documentation_vaplay.png)
+![](https://github.com/InvalidCastEx/CommandLineMedia/blob/master/docs/Documentation_vaplay.png)
 
 A sample voice attack profile has been included with the release. The sample assumes that you have extracted the executable to C:\Program Files (x86)\VoiceAttack\Tools\. If you have extracted the file to a different directory you will need to update the path for each of the commands in the sample.
 ## Limitations
