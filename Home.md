@@ -10,4 +10,4 @@ This application was primarily designed for use with [Voice Attack](http://www.v
 
     clmcontrol <Process Name> [-p] [-pp] [-pa] [-s] [-vm] [-mvm] [-vu] [-mvu] [-vd] [-mvd] [-nt] [-pt] [-?]
 
-For additional usage details see the [documentation page](https://github.com/InvalidCastEx/CommandLineMedia/edit/master/docs/Documentation.md)
+For additional usage details see the [documentation page](https://github.com/InvalidCastEx/CommandLineMedia/wiki/Documentation)
