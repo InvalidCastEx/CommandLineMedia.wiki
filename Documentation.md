@@ -43,7 +43,7 @@ To use this application with Voice Attack choose Run an Application (in Other) w
 For example to issue the Play/Pause command to Spotify you would use something like:
 ![](https://github.com/InvalidCastEx/CommandLineMedia/blob/master/docs/Documentation_vaplay.png)
 
-A sample voice attack profile has been included with the release. The sample assumes that you have extracted the executable to C:\Program Files (x86)\VoiceAttack\Tools\. If you have extracted the file to a different directory you will need to update the path for each of the commands in the sample.
+A [sample voice attack profile](https://raw.githubusercontent.com/InvalidCastEx/CommandLineMedia/master/docs/Sample%20Spotify%20Voice%20Attack%20Profile.vap) (Right click -> Save As...) has been included in the source code. The sample assumes that you have extracted the executable to C:\Program Files (x86)\VoiceAttack\Tools\. If you have extracted the file to a different directory you will need to update the path for each of the commands in the sample.
 ## Limitations
 * The volume up and down commands change the volume by one tick every time it is included. You will likely want to include multiple instances of these commands when changing the volume. For example:
 
